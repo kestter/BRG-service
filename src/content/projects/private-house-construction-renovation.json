@@ -1,0 +1,60 @@
+{
+  "order": 3,
+  "status": "completed",
+  "photo": "project-villa",
+  "area": null,
+  "title": {
+    "ka": "კერძო სახლის მშენებლობა და სრული რემონტი",
+    "en": "Private House Construction and Full Renovation"
+  },
+  "location": {
+    "ka": "საქართველო",
+    "en": "Georgia"
+  },
+  "description": {
+    "ka": "კერძო სახლის მშენებლობა და სრული რემონტი, კონსტრუქციული სამუშაოებიდან შიდა მოპირკეთებასა და ეზოს კეთილმოწყობამდე.",
+    "en": "Construction and full renovation of a private house, from structural works to interior finishing and landscaping."
+  },
+  "works": {
+    "ka": [
+      "კონსტრუქციული სამუშაოები",
+      "საინჟინრო სისტემები",
+      "ფასადის სამუშაოები",
+      "შიდა მოპირკეთება",
+      "გარე სივრცის კეთილმოწყობა"
+    ],
+    "en": [
+      "Structural works",
+      "Engineering systems",
+      "Façade works",
+      "Interior finishing",
+      "Landscaping"
+    ]
+  },
+  "gallery": [
+    {
+      "photo": "villa-before",
+      "phase": "before"
+    },
+    {
+      "photo": "villa-structure",
+      "phase": "progress"
+    },
+    {
+      "photo": "villa-facade",
+      "phase": "result"
+    },
+    {
+      "photo": "villa-interior",
+      "phase": "result"
+    },
+    {
+      "photo": "villa-dining",
+      "phase": "result"
+    },
+    {
+      "photo": "villa-garden",
+      "phase": "result"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+.service-list {
+  padding-block: clamp(1.5rem, 4vw, 4rem);
+}
+
+.service-list__item {
+  display: grid;
+  gap: 1.25rem;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.service-list__item + .service-list__item {
+  border-top: 1px solid var(--color-navy-line);
+}
+
+.service-list__item h2 {
+  font-size: var(--text-title-m);
+  font-weight: 300;
+}
+
+.service-list__text {
+  display: grid;
+  gap: 1rem;
+  max-width: 62ch;
+  color: var(--color-slate);
+}
+
+@media (min-width: 64rem) {
+  .service-list__item {
+    grid-template-columns: 5rem 5fr 7fr;
+    column-gap: var(--space-m);
+  }
+}

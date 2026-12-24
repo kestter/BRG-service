@@ -1,0 +1,18 @@
+.page-header {
+  padding-block: var(--space-l) clamp(3rem, 2rem + 4vw, 6rem);
+}
+
+.page-header__title {
+  max-width: 20ch;
+  margin-top: clamp(1rem, 3vw, 3rem);
+  font-size: var(--text-title-l);
+  font-weight: 300;
+}
+
+.page-header__subtitle {
+  max-width: 60ch;
+  margin-top: 1.5rem;
+  color: var(--color-light-muted);
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "photo": "blog-renovation",
+  "title": {
+    "ka": "როგორ მოვემზადოთ სრული რემონტისთვის",
+    "en": "How to Prepare for a Full Renovation"
+  },
+  "summary": {
+    "ka": "სამი გადაწყვეტილება, რომელთა მიღებაც სამუშაოების დაწყებამდე ჯობს.",
+    "en": "Three decisions worth making before any work begins."
+  },
+  "sections": [
+    {
+      "heading": {
+        "ka": "განსაზღვრეთ, როგორ იცხოვრებთ",
+        "en": "Start with how you will live there"
+      },
+      "text": {
+        "ka": "სანამ მასალებსა და ფერებზე იფიქრებთ, ჩამოწერეთ, რამდენი ადამიანი ისარგებლებს სივრცით, რა უნდა მოთავსდეს თითოეულ ოთახში და რა არ მოგწონთ არსებულ გეგმარებაში. ეს სია დიზაინერს უფრო მეტს ეტყვის, ვიდრე ფოტოების კოლექცია.",
+        "en": "Before thinking about materials and colours, write down how many people will use the space, what each room has to hold and what does not work in the current layout. This list tells a designer more than a folder of pictures."
+      }
+    },
+    {
+      "heading": {
+        "ka": "შეათანხმეთ ბიუჯეტი და პრიორიტეტები",
+        "en": "Agree on the budget and priorities"
+      },
+      "text": {
+        "ka": "გამოყავით ის, რისი შეცვლაც მოგვიანებით რთულია: ელექტროობა, სანტექნიკა, იატაკის საფუძველი. ავეჯისა და დეკორის განახლება შემდეგაც შესაძლებელია, კედელში ჩამალული სისტემებისა კი გაცილებით ძვირი ჯდება.",
+        "en": "Separate out what is difficult to change later: wiring, plumbing, the floor base. Furniture and decor can be updated at any time, while systems hidden in the walls are far more expensive to revisit."
+      }
+    },
+    {
+      "heading": {
+        "ka": "დაგეგმეთ დრო",
+        "en": "Plan the time"
+      },
+      "text": {
+        "ka": "სრული რემონტის დროს ბინაში ცხოვრება, როგორც წესი, შეუძლებელია. წინასწარ გადაწყვიტეთ, სად იცხოვრებთ და სად შეინახავთ ნივთებს, და გაითვალისწინეთ შეკვეთით დასამზადებელი ელემენტების მიწოდების ვადებიც.",
+        "en": "Living in an apartment during a full renovation is usually not possible. Decide in advance where you will stay and where your belongings will be stored, and allow for the lead times of made-to-order items."
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+.social-links {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: -0.6875rem;
+}
+
+.social-links__link {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  transition: color var(--transition);
+}
+
+.social-links__link:hover {
+  color: var(--color-gold);
+}

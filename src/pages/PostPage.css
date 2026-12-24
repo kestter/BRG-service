@@ -1,0 +1,39 @@
+.post {
+  display: grid;
+  gap: var(--space-l);
+  padding-block: var(--space-l) var(--space-section);
+}
+
+.post > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.post__body {
+  display: grid;
+  gap: 2.5rem;
+  max-width: 64ch;
+  line-height: 1.8;
+}
+
+.post__body h2 {
+  margin-bottom: 0.75rem;
+  font-size: var(--text-title-s);
+  font-weight: 500;
+}
+
+@media (min-width: 64rem) {
+  .post {
+    grid-template-columns: 5fr 7fr;
+    gap: clamp(3rem, 6vw, 6rem);
+    padding-top: clamp(4rem, 6vw, 6rem);
+  }
+
+  .post > img {
+    position: sticky;
+    top: calc(var(--header-height) + 2rem);
+    aspect-ratio: 4 / 5;
+  }
+}
