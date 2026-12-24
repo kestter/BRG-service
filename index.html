@@ -1,18 +1,1480 @@
 <!doctype html>
 <html lang="ka">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ბი არ ჯი სერვისი | ერთი გუნდი, სრული მომსახურება</title>
+    <title>ერთი გუნდი, სრული მომსახურება | ბი არ ჯი სერვისი</title>
     <meta name="description" content="რემონტი, მშენებლობა, არქიტექტურა, ინტერიერის დიზაინი და ავეჯის დამზადება ერთ სივრცეში." />
-    <meta name="theme-color" content="#1A2238" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1a2238" />
+    <link rel="canonical" href="https://brgservice.ge/" />
+    <link rel="alternate" hreflang="ka" href="https://brgservice.ge/" />
+    <link rel="alternate" hreflang="en" href="https://brgservice.ge/?lang=en" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="BRG Service" />
-    <meta property="og:image" content="https://brgservice.ge/og-image.jpg" />
+    <meta property="og:url" content="https://brgservice.ge/" />
+    <meta property="og:title" content="ერთი გუნდი, სრული მომსახურება." />
+    <meta property="og:description" content="რემონტი, მშენებლობა, არქიტექტურა, ინტერიერის დიზაინი და ავეჯის დამზადება ერთ სივრცეში." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?fm=jpg&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Cpath%20fill%3D'%231A2238'%20d%3D'M0%200h64v64H0z'%2F%3E%3Cpath%20fill%3D'%23F9F8F6'%20fill-rule%3D'evenodd'%20transform%3D'translate(12%2015.5)%20scale(.156)'%20d%3D'M0%200H192A64%2057%200%200%201%20232%20102A68%2059%200%200%201%20192%20211H0ZM28%2022V187H190A39%2035%200%200%200%20190%20117H41L64%2094H190A36%2036%200%200%200%20190%2022Z'%2F%3E%3C%2Fsvg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..600&amp;family=Noto+Sans+Georgian:wght@300..600&amp;display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
   </head>
+
+  <!-- Text is Georgian by default; the English version of each text sits in its data-en attribute. -->
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <!-- Logo and icons, drawn with <use href="#..."> -->
+    <svg width="0" height="0" class="sprite" aria-hidden="true">
+      <g id="logo">
+        <path fill-rule="evenodd" d="M0 0H192A64 57 0 0 1 232 102A68 59 0 0 1 192 211H0ZM28 22V187H190A39 35 0 0 0 190 117H41L64 94H190A36 36 0 0 0 190 22Z M304 102H334V211H304Z M288 0H466A70 62.5 0 0 1 466 125H441L522 187Q540 201 565 211H528Q507 211 490 198L365 102H466A40 40 0 0 0 466 22H314Z M824 0H683A111 105.5 0 0 0 683 211H824V95H724L698 118H795V187H683A81 82.5 0 0 1 683 22H799Z" />
+        <path d="M47.4 342.6Q42.2 342.6 37.5 341.1Q32.8 339.7 30 337.3L32.9 331Q35.5 333.1 39.4 334.5Q43.3 335.9 47.4 335.9Q50.8 335.9 53 335.1Q55.1 334.4 56.1 333.1Q57.1 331.8 57.1 330.1Q57.1 328.1 55.7 326.9Q54.2 325.7 51.9 324.9Q49.6 324.2 46.8 323.6Q44 323 41.2 322.1Q38.4 321.3 36.1 319.9Q33.8 318.5 32.4 316.3Q31 314 31 310.5Q31 306.9 32.9 303.9Q34.8 301 38.7 299.2Q42.6 297.4 48.7 297.4Q52.6 297.4 56.5 298.4Q60.4 299.4 63.3 301.3L60.7 307.6Q57.8 305.8 54.7 305Q51.5 304.1 48.6 304.1Q45.3 304.1 43.1 305Q41 305.8 40 307.1Q39 308.5 39 310.1Q39 312.2 40.5 313.4Q41.9 314.6 44.2 315.3Q46.5 316 49.3 316.6Q52.1 317.3 54.9 318.1Q57.7 318.9 60 320.3Q62.3 321.6 63.7 323.8Q65.2 326.1 65.2 329.5Q65.2 333.1 63.2 336Q61.3 339 57.3 340.8Q53.4 342.6 47.4 342.6ZM152 342V298H184.1V304.9H160.1V335.1H185V342ZM159.5 323V316.3H181.4V323ZM272 342V298H290Q298.8 298 303.8 302.2Q308.8 306.3 308.8 313.7Q308.8 318.5 306.5 322Q304.3 325.5 300.1 327.3Q295.9 329.2 290.1 329.2H276.5L280.2 325.5V342ZM300.7 342 289.6 326H298.4L309.6 342ZM280.2 326.4 276.5 322.4H289.7Q295.1 322.4 297.8 320.1Q300.6 317.8 300.6 313.7Q300.6 309.5 297.8 307.2Q295.1 304.9 289.7 304.9H276.5L280.2 300.9ZM409.2 342 390 298H398.9L416 337.8H410.9L428.3 298H436.4L417.3 342ZM520 342V298H528.2V342ZM638.5 342.6Q633.5 342.6 629.2 341Q624.9 339.3 621.7 336.2Q618.5 333.2 616.8 329.1Q615 324.9 615 320Q615 315.1 616.8 310.9Q618.5 306.8 621.7 303.8Q624.9 300.7 629.2 299Q633.5 297.4 638.6 297.4Q644 297.4 648.4 299.2Q652.9 301.1 656 304.7L650.7 309.7Q648.3 307.1 645.4 305.8Q642.4 304.5 639 304.5Q635.5 304.5 632.7 305.6Q629.8 306.8 627.7 308.9Q625.6 310.9 624.4 313.8Q623.2 316.6 623.2 320Q623.2 323.4 624.4 326.2Q625.6 329.1 627.7 331.1Q629.8 333.2 632.7 334.4Q635.5 335.5 639 335.5Q642.4 335.5 645.4 334.2Q648.3 332.9 650.7 330.2L656 335.2Q652.9 338.9 648.4 340.7Q644 342.6 638.5 342.6ZM741 342V298H773.1V304.9H749.1V335.1H774V342ZM748.5 323V316.3H770.4V323Z" />
+      </g>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+      <symbol id="icon-manager" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></symbol>
+      <symbol id="icon-estimate" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></symbol>
+      <symbol id="icon-media" viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></symbol>
+      <symbol id="icon-warranty" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol>
+      <symbol id="icon-report" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></symbol>
+      <symbol id="icon-supervision" viewBox="0 0 24 24"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" /><path d="M14 6a6 6 0 0 1 6 6v3" /><path d="M4 15v-3a6 6 0 0 1 6-6" /><rect x="2" y="15" width="20" height="4" rx="1" /></symbol>
+      <symbol id="icon-changes" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z" /></symbol>
+      <symbol id="icon-timeline" viewBox="0 0 24 24"><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="m9 15 2 2 4-4" /></symbol>
+      <symbol id="icon-stages" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+      <symbol id="icon-contact" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol>
+      <symbol id="icon-meeting" viewBox="0 0 24 24"><path d="M18 21a8 8 0 0 0-16 0" /><circle cx="10" cy="8" r="5" /><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" /></symbol>
+      <symbol id="icon-visit" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></symbol>
+      <symbol id="icon-planning" viewBox="0 0 24 24"><path d="m12.99 6.74 1.93 3.44" /><path d="M19.136 12a10 10 0 0 1-14.271 0" /><path d="m21 21-2.16-3.84" /><path d="m3 21 8.02-14.26" /><circle cx="12" cy="5" r="2" /></symbol>
+      <symbol id="icon-contract" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="m9 15 2 2 4-4" /></symbol>
+      <symbol id="icon-implementation" viewBox="0 0 24 24"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" /><path d="M14 6a6 6 0 0 1 6 6v3" /><path d="M4 15v-3a6 6 0 0 1 6-6" /><rect x="2" y="15" width="20" height="4" rx="1" /></symbol>
+      <symbol id="icon-handover" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></symbol>
+      <symbol id="icon-residential" viewBox="0 0 24 24"><rect width="16" height="6" x="2" y="2" rx="2" /><path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" /><rect width="4" height="6" x="8" y="16" rx="1" /></symbol>
+      <symbol id="icon-commercial" viewBox="0 0 24 24"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></symbol>
+      <symbol id="icon-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol>
+      <symbol id="icon-interior" viewBox="0 0 24 24"><path d="M12 12v6" /><path d="M4.077 10.615A1 1 0 0 0 5 12h14a1 1 0 0 0 .923-1.385l-3.077-7.384A2 2 0 0 0 15 2H9a2 2 0 0 0-1.846 1.23Z" /><path d="M8 20a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1z" /></symbol>
+      <symbol id="icon-architecture" viewBox="0 0 24 24"><path d="m12.99 6.74 1.93 3.44" /><path d="M19.136 12a10 10 0 0 1-14.271 0" /><path d="m21 21-2.16-3.84" /><path d="m3 21 8.02-14.26" /><circle cx="12" cy="5" r="2" /></symbol>
+      <symbol id="icon-furniture" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" /><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /><path d="M5 18v2" /><path d="M19 18v2" /></symbol>
+      <symbol id="icon-materials" viewBox="0 0 24 24"><path d="M12 22V12" /><path d="M20.27 18.27 22 20" /><path d="M21 10.498V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.98-.559" /><path d="M3.29 7 12 12l8.71-5" /><path d="m7.5 4.27 8.997 5.148" /><circle cx="18.5" cy="16.5" r="2.5" /></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+      <symbol id="icon-location" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></symbol>
+      <symbol id="icon-area" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /></symbol>
+      <symbol id="icon-status" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M14 21v-8h2.7l.4-3.1H14V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.3H8V13h2.8v8z" /></symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm0 1.6a2.9 2.9 0 0 0-2.9 2.9v9a2.9 2.9 0 0 0 2.9 2.9h9a2.9 2.9 0 0 0 2.9-2.9v-9a2.9 2.9 0 0 0-2.9-2.9ZM12 7.4a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 0 1 0-9.2ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm4.8-2.9a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z" /></symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4 9h3.4v11H4zM5.7 3.7a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM9.6 9h3.3v1.5c.5-.9 1.6-1.8 3.3-1.8 3.5 0 4.1 2.3 4.1 5.3v6h-3.4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H9.6z" /></symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5Zm0 17.2c-1.4 0-2.8-.4-4-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A7.8 7.8 0 1 1 12 19.7Zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.4 6.4 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.8 2.4.8 3.2.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.3-.1-.1-.3-.2-.5-.3Z" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main" data-en="Skip to content">მთავარ შინაარსზე გადასვლა</a>
+
+    <header class="header header--transparent">
+      <div class="header__inner container">
+        <a class="header__logo" href="#/" aria-label="BRG Service">
+          <svg viewBox="0 0 824 343" fill="currentColor" aria-hidden="true"><use href="#logo" /></svg>
+        </a>
+        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="მენიუ" data-en-aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+        <div id="site-menu" class="header__menu">
+          <nav aria-label="მთავარი ნავიგაცია" data-en-aria-label="Main navigation">
+            <ul class="header__links">
+              <li><a class="header__link" href="#/" data-en="Home">მთავარი</a></li>
+              <li><a class="header__link" href="#/standard" data-en="BRG Standard">ბი არ ჯი სტანდარტი</a></li>
+              <li><a class="header__link" href="#/services" data-en="Services">მომსახურებები</a></li>
+              <li><a class="header__link" href="#/projects" data-en="Projects">პროექტები</a></li>
+              <li><a class="header__link" href="#/blog" data-en="Blog">ბლოგი</a></li>
+              <li><a class="header__link" href="#/contact" data-en="Contact">კონტაქტი</a></li>
+            </ul>
+          </nav>
+          <div class="language-switch">
+            <button type="button" lang="ka" data-language="ka" aria-label="ქართული">KA</button>
+            <button type="button" lang="en" data-language="en" aria-label="English">EN</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Every block in <main> lists the pages it belongs to in data-pages; main.js shows the matching ones. -->
+    <main id="main" tabindex="-1">
+      <!-- ==================== Home ==================== -->
+
+      <section class="hero section--dark" data-pages="home">
+        <div class="hero__collage" aria-hidden="true">
+          <img
+            src="https://images.pexels.com/photos/5582597/pexels-photo-5582597.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+            srcset="https://images.pexels.com/photos/5582597/pexels-photo-5582597.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/5582597/pexels-photo-5582597.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/5582597/pexels-photo-5582597.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+            sizes="(min-width: 48rem) 50vw, 100vw"
+            width="960" height="640"
+            alt=""
+            fetchpriority="high"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&amp;q=75&amp;w=960"
+            srcset="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&amp;q=75&amp;w=1800 1800w"
+            sizes="(min-width: 48rem) 50vw, 100vw"
+            width="960" height="699"
+            alt=""
+            fetchpriority="high"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;q=75&amp;w=960"
+            srcset="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;q=75&amp;w=1800 1800w"
+            sizes="(min-width: 48rem) 50vw, 100vw"
+            width="960" height="640"
+            alt=""
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero__content container">
+          <h1 class="hero__headline" data-en="One Team, Complete Service.">ერთი გუნდი, სრული მომსახურება.</h1>
+          <p class="hero__text" data-en="Renovation, construction, architecture, interior design and custom furniture production, all in one place.">რემონტი, მშენებლობა, არქიტექტურა, ინტერიერის დიზაინი და ავეჯის დამზადება ერთ სივრცეში.</p>
+          <div class="hero__buttons">
+            <a class="button button--primary" href="#/contact" data-en="Contact Us">დაგვიკავშირდით</a>
+            <a class="button button--secondary" href="#/services" data-en="Our Services">ჩვენი მომსახურებები</a>
+            <a class="button button--secondary" href="#/standard" data-en="Explore BRG Standard">გაეცანით ბი არ ჯი სტანდარტს</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" data-pages="home">
+        <div class="about container">
+          <div class="about__copy">
+            <h2 class="section__title" data-en="About Us">ჩვენ შესახებ</h2>
+            <p class="about__lead" data-en="BRG Service is a newly established company built on its founders’ extensive experience and knowledge gained in the construction industry across Georgia.">ბი არ ჯი სერვისი ახალი კომპანიაა, რომლის საფუძველსაც მისი დამფუძნებლების მრავალწლიანი გამოცდილება და საქართველოს მასშტაბით სამშენებლო სფეროში დაგროვებული ცოდნა წარმოადგენს.</p>
+          </div>
+          <img
+            class="about__photo"
+            src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;q=75&amp;w=960"
+            srcset="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;q=75&amp;w=1800 1800w"
+            sizes="(min-width: 60rem) 42vw, 90vw"
+            width="960" height="641"
+            alt=""
+            loading="lazy"
+          />
+          <div class="about__paragraphs">
+            <p data-en="Our team brings together project managers, architects, interior designers, technical specialists and experienced tradespeople.">ჩვენი გუნდი აერთიანებს პროექტის მენეჯერებს, არქიტექტორებს, ინტერიერის დიზაინერებს, ტექნიკურ სპეციალისტებსა და გამოცდილ ხელოსნებს.</p>
+            <p data-en="Our concept is based on bringing renovation and construction services together under one roof, from initial project planning to full completion.">ჩვენი კონცეფცია ეფუძნება რემონტთან და მშენებლობასთან დაკავშირებული მომსახურებების ერთ სივრცეში გაერთიანებას, პროექტის დაგეგმარებიდან მის სრულ განხორციელებამდე.</p>
+            <p data-en="Our goal is to provide clients with a comfortable, transparent and professionally organised work process.">ჩვენი მიზანია დამკვეთისთვის კომფორტული, გამჭვირვალე და პროფესიონალურად ორგანიზებული სამუშაო პროცესის უზრუნველყოფა.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--stone" data-pages="home">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title" data-en="Services">მომსახურებები</h2>
+            <a class="arrow-link" href="#/services">
+              <span data-en="Our Services">ჩვენი მომსახურებები</span>
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </a>
+          </header>
+          <ul class="service-index">
+            <li class="service-index__item--active">
+              <a class="service-index__link" href="#/services#residential" data-en="Residential Apartment Renovation">საცხოვრებელი ბინების რემონტი</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="540"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li>
+              <a class="service-index__link" href="#/services#commercial" data-en="Commercial Property Renovation">კომერციული ფართების რემონტი</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="641"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li>
+              <a class="service-index__link" href="#/services#house" data-en="Private House Construction and Renovation">კერძო სახლების მშენებლობა და რემონტი</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="805"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li>
+              <a class="service-index__link" href="#/services#interior" data-en="Interior Design">ინტერიერის დიზაინი</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="506"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li>
+              <a class="service-index__link" href="#/services#architecture" data-en="Architectural Services">არქიტექტურული მომსახურება</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="646"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li>
+              <a class="service-index__link" href="#/services#furniture" data-en="Custom Furniture Production">ავეჯის დამზადება</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="720"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+            <li>
+              <a class="service-index__link" href="#/services#materials" data-en="Material Sourcing and Procurement">მასალების მოძიება და შესყიდვა</a>
+              <div class="service-index__photo">
+                <img
+                  src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 40vw, 6rem"
+                  width="960" height="640"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="highlights section--dark" data-pages="home">
+        <img
+          class="highlights__photo"
+          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;q=75&amp;w=960"
+          srcset="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;q=75&amp;w=1800 1800w"
+          sizes="(min-width: 60rem) 60vw, 100vw"
+          width="960" height="636"
+          alt=""
+          loading="lazy"
+        />
+        <div class="highlights__content">
+          <h2 class="section__title" data-en="BRG Standard">ბი&nbsp;არ&nbsp;ჯი სტანდარტი</h2>
+          <p class="highlights__subtitle" data-en="A consistent standard of service at every stage of your project.">მომსახურების ერთიანი სტანდარტი თქვენი პროექტის ყველა ეტაპზე.</p>
+          <ul class="highlights__list">
+            <li>
+              <svg class="icon icon--large" width="32" height="32" aria-hidden="true"><use href="#icon-manager" /></svg>
+              <h3 data-en="Dedicated Project Manager">პერსონალური პროექტის მენეჯერი</h3>
+              <p data-en="You have a single dedicated point of contact who manages your project, coordinates all works and ensures continuous communication with you.">თქვენ გყავთ ერთი პასუხისმგებელი საკონტაქტო პირი, რომელიც მართავს თქვენს პროექტს, კოორდინაციას უწევს სამუშაოებს და უზრუნველყოფს თქვენთან მუდმივ კომუნიკაციას.</p>
+            </li>
+            <li>
+              <svg class="icon icon--large" width="32" height="32" aria-hidden="true"><use href="#icon-estimate" /></svg>
+              <h3 data-en="Detailed and Transparent Cost Estimates">დეტალური და გამჭვირვალე ხარჯთაღრიცხვა</h3>
+              <p data-en="Before work begins, you receive a detailed cost estimate outlining the scope of work, required materials, quantities and costs. The cost estimate approved upon signing the contract is final and remains unchanged, except for additional or modified works requested by you.">სამუშაოების დაწყებამდე იღებთ დეტალურ ხარჯთაღრიცხვას, რომელშიც ასახულია შესასრულებელი სამუშაოები, საჭირო მასალები, მათი რაოდენობები და ღირებულება. ხელშეკრულების გაფორმებისას დამტკიცებული ხარჯთაღრიცხვა საბოლოოა და უცვლელი რჩება, გარდა თქვენი სურვილით დამატებული ან შეცვლილი სამუშაოებისა.</p>
+            </li>
+            <li>
+              <svg class="icon icon--large" width="32" height="32" aria-hidden="true"><use href="#icon-media" /></svg>
+              <h3 data-en="Daily Photo and Video Updates">ყოველდღიური ფოტო და ვიდეოანგარიში</h3>
+              <p data-en="You receive daily photos and videos of the ongoing work at your site, allowing you to follow the progress without having to visit the site in person.">ყოველდღიურად იღებთ ობიექტზე მიმდინარე სამუშაოების ამსახველ ფოტო და ვიდეომასალას, რაც საშუალებას გაძლევთ თვალი ადევნოთ პროცესს ადგილზე მისვლის გარეშე.</p>
+            </li>
+            <li>
+              <svg class="icon icon--large" width="32" height="32" aria-hidden="true"><use href="#icon-warranty" /></svg>
+              <h3 data-en="Warranty Service">საგარანტიო მომსახურება</h3>
+              <p data-en="Our responsibility does not end with project handover. All completed works are covered by the warranty terms agreed in advance.">ჩვენი პასუხისმგებლობა პროექტის ჩაბარებით არ სრულდება. შესრულებულ სამუშაოებზე ვრცელდება წინასწარ შეთანხმებული საგარანტიო პირობები.</p>
+            </li>
+          </ul>
+          <a class="button button--primary" href="#/standard" data-en="Explore BRG Standard">გაეცანით ბი არ ჯი სტანდარტს</a>
+        </div>
+      </section>
+
+      <!-- ==================== BRG Standard and BRG Process ==================== -->
+
+      <header class="page-header section--dark" data-pages="standard" hidden>
+        <div class="container">
+          <h1 class="page-header__title" data-en="BRG Standard">ბი&nbsp;არ&nbsp;ჯი სტანდარტი</h1>
+          <p class="page-header__subtitle" data-en="A consistent standard of service at every stage of your project.">მომსახურების ერთიანი სტანდარტი თქვენი პროექტის ყველა ეტაპზე.</p>
+        </div>
+      </header>
+
+      <section class="section" data-pages="standard" hidden>
+        <ul class="standard-grid container">
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-manager" /></svg>
+            <h2 data-en="Dedicated Project Manager">პერსონალური პროექტის მენეჯერი</h2>
+            <p data-en="You have a single dedicated point of contact who manages your project, coordinates all works and ensures continuous communication with you.">თქვენ გყავთ ერთი პასუხისმგებელი საკონტაქტო პირი, რომელიც მართავს თქვენს პროექტს, კოორდინაციას უწევს სამუშაოებს და უზრუნველყოფს თქვენთან მუდმივ კომუნიკაციას.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-estimate" /></svg>
+            <h2 data-en="Detailed and Transparent Cost Estimates">დეტალური და გამჭვირვალე ხარჯთაღრიცხვა</h2>
+            <p data-en="Before work begins, you receive a detailed cost estimate outlining the scope of work, required materials, quantities and costs. The cost estimate approved upon signing the contract is final and remains unchanged, except for additional or modified works requested by you.">სამუშაოების დაწყებამდე იღებთ დეტალურ ხარჯთაღრიცხვას, რომელშიც ასახულია შესასრულებელი სამუშაოები, საჭირო მასალები, მათი რაოდენობები და ღირებულება. ხელშეკრულების გაფორმებისას დამტკიცებული ხარჯთაღრიცხვა საბოლოოა და უცვლელი რჩება, გარდა თქვენი სურვილით დამატებული ან შეცვლილი სამუშაოებისა.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-media" /></svg>
+            <h2 data-en="Daily Photo and Video Updates">ყოველდღიური ფოტო და ვიდეოანგარიში</h2>
+            <p data-en="You receive daily photos and videos of the ongoing work at your site, allowing you to follow the progress without having to visit the site in person.">ყოველდღიურად იღებთ ობიექტზე მიმდინარე სამუშაოების ამსახველ ფოტო და ვიდეომასალას, რაც საშუალებას გაძლევთ თვალი ადევნოთ პროცესს ადგილზე მისვლის გარეშე.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-report" /></svg>
+            <h2 data-en="Weekly Progress Reports">ყოველკვირეული პროგრესის ანგარიში</h2>
+            <p data-en="Every week, you receive detailed information about completed works, overall project progress and activities planned for the following week.">ყოველკვირეულად იღებთ დეტალურ ინფორმაციას შესრულებული სამუშაოების, პროექტის მიმდინარეობისა და მომდევნო კვირისთვის დაგეგმილი სამუშაოების შესახებ.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-supervision" /></svg>
+            <h2 data-en="Daily Site Supervision">ყოველდღიური ზედამხედველობა</h2>
+            <p data-en="Our team supervises the work process daily, monitoring the quality of workmanship, the sequence of activities and compliance with agreed requirements.">სამუშაო პროცესს ყოველდღიურად ზედამხედველობს ჩვენი გუნდი, რომელიც აკონტროლებს შესრულებული სამუშაოების ხარისხს, სამუშაოების თანმიმდევრობასა და შეთანხმებულ მოთხოვნებთან შესაბამისობას.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-changes" /></svg>
+            <h2 data-en="Changes Only at Your Request">ცვლილებები მხოლოდ თქვენი სურვილით</h2>
+            <p data-en="We carry out exactly the work initially agreed upon. Any changes or additions to the project are made exclusively at your request and subject to prior agreement on the relevant terms.">ჩვენ ვასრულებთ ზუსტად იმ სამუშაოებს, რომლებზეც თავდაპირველად შევთანხმდით. პროექტში ცვლილებები ან დამატებები ხორციელდება მხოლოდ თქვენი სურვილით და შესაბამისი პირობების წინასწარი შეთანხმებით.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-timeline" /></svg>
+            <h2 data-en="Adherence to Timelines and Budget">ვადებისა და ბიუჯეტის დაცვა</h2>
+            <p data-en="We plan and manage the work process in accordance with the agreed timelines and budget, aiming to minimise unforeseen costs and delays.">სამუშაო პროცესს ვგეგმავთ და ვმართავთ წინასწარ შეთანხმებული ვადებისა და ბიუჯეტის შესაბამისად, გაუთვალისწინებელი ხარჯებისა და შეფერხებების მინიმუმამდე შემცირების მიზნით.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-stages" /></svg>
+            <h2 data-en="Stage-Based Acceptance and Payments">ეტაპობრივი მიღება-ჩაბარება და ანგარიშსწორება</h2>
+            <p data-en="The work process is divided into stages agreed in advance. Upon completion of each stage, the completed works are inspected and formally accepted, followed by the corresponding payment.">სამუშაო პროცესი დაყოფილია წინასწარ შეთანხმებულ ეტაპებად. თითოეული ეტაპის დასრულების შემდეგ ხდება შესრულებული სამუშაოების შემოწმება, მიღება-ჩაბარება და შესაბამისი ანგარიშსწორება.</p>
+          </li>
+          <li>
+            <svg class="icon icon--large" width="36" height="36" aria-hidden="true"><use href="#icon-warranty" /></svg>
+            <h2 data-en="Warranty Service">საგარანტიო მომსახურება</h2>
+            <p data-en="Our responsibility does not end with project handover. All completed works are covered by the warranty terms agreed in advance.">ჩვენი პასუხისმგებლობა პროექტის ჩაბარებით არ სრულდება. შესრულებულ სამუშაოებზე ვრცელდება წინასწარ შეთანხმებული საგარანტიო პირობები.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="process" data-pages="standard" hidden>
+        <div class="process__sticky container">
+          <header class="process__header">
+            <h2 class="process__title" data-en="BRG Process">ბი&nbsp;არ&nbsp;ჯი პროცესი</h2>
+            <p data-en="From initial contact through project completion and subsequent warranty service.">პირველადი კომუნიკაციიდან პროექტის დასრულებამდე და შემდგომ საგარანტიო მომსახურებამდე.</p>
+          </header>
+
+          <ol class="wheel">
+            <li class="wheel__stage" style="--index: 0">
+              <button class="wheel__button" type="button" data-en="Initial Contact">პირველადი კომუნიკაცია</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 1">
+              <button class="wheel__button" type="button" data-en="Introductory Meeting">გაცნობითი შეხვედრა</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 2">
+              <button class="wheel__button" type="button" data-en="Site Visit and Measurements">ობიექტზე ვიზიტი და აზომვები</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 3">
+              <button class="wheel__button" type="button" data-en="Project Planning and Cost Estimation">დაგეგმარება და ხარჯთაღრიცხვა</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 4">
+              <button class="wheel__button" type="button" data-en="Agreement and Contract Signing">შეთანხმება და ხელშეკრულების გაფორმება</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 5">
+              <button class="wheel__button" type="button" data-en="Project Implementation">პროექტის განხორციელება</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 6">
+              <button class="wheel__button" type="button" data-en="Acceptance and Handover">მიღება-ჩაბარება</button>
+              <span class="wheel__arrow"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-chevron" /></svg></span>
+            </li>
+            <li class="wheel__stage" style="--index: 7">
+              <button class="wheel__button" type="button" data-en="Warranty Service">საგარანტიო მომსახურება</button>
+            </li>
+          </ol>
+
+          <div class="process__detail">
+            <ol class="process__progress" aria-label="პროცესის ეტაპები" data-en-aria-label="Process stages">
+              <li><button type="button" aria-label="პირველადი კომუნიკაცია" data-en-aria-label="Initial Contact"></button></li>
+              <li><button type="button" aria-label="გაცნობითი შეხვედრა" data-en-aria-label="Introductory Meeting"></button></li>
+              <li><button type="button" aria-label="ობიექტზე ვიზიტი და აზომვები" data-en-aria-label="Site Visit and Measurements"></button></li>
+              <li><button type="button" aria-label="დაგეგმარება და ხარჯთაღრიცხვა" data-en-aria-label="Project Planning and Cost Estimation"></button></li>
+              <li><button type="button" aria-label="შეთანხმება და ხელშეკრულების გაფორმება" data-en-aria-label="Agreement and Contract Signing"></button></li>
+              <li><button type="button" aria-label="პროექტის განხორციელება" data-en-aria-label="Project Implementation"></button></li>
+              <li><button type="button" aria-label="მიღება-ჩაბარება" data-en-aria-label="Acceptance and Handover"></button></li>
+              <li><button type="button" aria-label="საგარანტიო მომსახურება" data-en-aria-label="Warranty Service"></button></li>
+            </ol>
+            <div class="process__slides">
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-contact" /></svg>
+                <h3 data-en="Initial Contact">პირველადი კომუნიკაცია</h3>
+                <p data-en="You contact us through your preferred communication channel and provide initial information about your project, preferences and requirements.">გვიკავშირდებით თქვენთვის მოსახერხებელი საკომუნიკაციო არხით და გვაწვდით პირველად ინფორმაციას თქვენი პროექტის, სურვილებისა და საჭიროებების შესახებ.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-meeting" /></svg>
+                <h3 data-en="Introductory Meeting">გაცნობითი შეხვედრა</h3>
+                <p data-en="We arrange a meeting with your future project manager and, if necessary, an interior designer or architect. We discuss your vision, requirements, estimated budget and project implementation options.">ვგეგმავთ შეხვედრას თქვენს მომავალ პროექტის მენეჯერთან და საჭიროების შემთხვევაში ინტერიერის დიზაინერთან ან არქიტექტორთან. განვიხილავთ თქვენს ხედვას, მოთხოვნებს, სავარაუდო ბიუჯეტსა და პროექტის განხორციელების შესაძლებლობებს.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-visit" /></svg>
+                <h3 data-en="Site Visit and Measurements">ობიექტზე ვიზიტი და აზომვები</h3>
+                <p data-en="We inspect the site, assess its existing condition, take the necessary measurements, document it through photographs and videos, and collect the technical information required for project planning.">ვათვალიერებთ ობიექტს, ვაფასებთ არსებულ მდგომარეობას, ვატარებთ საჭირო აზომვებს, ფოტო და ვიდეოფიქსაციას და ვაგროვებთ პროექტის დაგეგმვისთვის აუცილებელ ტექნიკურ ინფორმაციას.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-planning" /></svg>
+                <h3 data-en="Project Planning and Cost Estimation">დაგეგმარება და ხარჯთაღრიცხვა</h3>
+                <p data-en="Based on the information gathered, we plan the project and, where necessary, arrange the preparation of project documentation and obtain the required construction permit. On this basis, we prepare the scope of work, a detailed cost estimate and the project implementation schedule.">მიღებული ინფორმაციის საფუძველზე ვგეგმავთ პროექტს და საჭიროების შემთხვევაში ვუზრუნველყოფთ საპროექტო დოკუმენტაციის მომზადებასა და მშენებლობის ნებართვის მოპოვებას. ამის საფუძველზე ვადგენთ შესასრულებელი სამუშაოების ჩამონათვალს, დეტალურ ხარჯთაღრიცხვასა და პროექტის განხორციელების გრაფიკს.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-contract" /></svg>
+                <h3 data-en="Agreement and Contract Signing">შეთანხმება და ხელშეკრულების გაფორმება</h3>
+                <p data-en="We agree on the scope of work, final cost estimate, completion deadlines, acceptance and payment stages, warranty terms and other conditions of cooperation. All agreed terms are incorporated into the contract.">ვათანხმებთ სამუშაოების მოცულობას, საბოლოო ხარჯთაღრიცხვას, შესრულების ვადებს, მიღება-ჩაბარებისა და ანგარიშსწორების ეტაპებს, საგარანტიო და თანამშრომლობის სხვა პირობებს. ყველა შეთანხმებული პირობა აისახება ხელშეკრულებაში.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-implementation" /></svg>
+                <h3 data-en="Project Implementation">პროექტის განხორციელება</h3>
+                <p data-en="We begin work in accordance with BRG Standard. Your dedicated project manager ensures full coordination of the works, quality control, adherence to timelines and budget, daily photo and video updates, and weekly progress reports.">ვიწყებთ სამუშაოებს ბი არ ჯი სტანდარტის შესაბამისად. თქვენი პერსონალური პროექტის მენეჯერი უზრუნველყოფს სამუშაოების სრულ კოორდინაციას, ხარისხის კონტროლს, ვადებისა და ბიუჯეტის დაცვას, ყოველდღიურ ფოტო და ვიდეოანგარიშსა და ყოველკვირეულ პროგრესის ანგარიშს.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-handover" /></svg>
+                <h3 data-en="Acceptance and Handover">მიღება-ჩაბარება</h3>
+                <p data-en="Acceptance of completed works and payments are carried out in accordance with the stages agreed in advance. Upon project completion, we verify that all completed works comply with the agreed terms and hand over the finished property to you.">შესრულებული სამუშაოების მიღება-ჩაბარება და ანგარიშსწორება მიმდინარეობს წინასწარ შეთანხმებული ეტაპების შესაბამისად. პროექტის დასრულებისას ვამოწმებთ შესრულებული სამუშაოების შესაბამისობას შეთანხმებულ პირობებთან და გადმოგცემთ დასრულებულ ობიექტს.</p>
+              </article>
+              <article class="process__slide">
+                <svg class="icon icon--large" width="44" height="44" aria-hidden="true"><use href="#icon-warranty" /></svg>
+                <h3 data-en="Warranty Service">საგარანტიო მომსახურება</h3>
+                <p data-en="Our cooperation does not end with project handover. Throughout the warranty period, we provide services in accordance with the agreed warranty terms.">ჩვენი თანამშრომლობა პროექტის ჩაბარებით არ სრულდება. საგარანტიო პერიოდის განმავლობაში უზრუნველვყოფთ საგარანტიო პირობებით გათვალისწინებულ მომსახურებას.</p>
+              </article>
+            </div>
+            <div class="process__controls">
+              <button type="button" data-step="-1">
+                <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+                <span data-en="Previous">წინა</span>
+              </button>
+              <button type="button" data-step="1">
+                <span data-en="Next">შემდეგი</span>
+                <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="call-to-action section--stone" data-pages="standard" hidden>
+        <div class="call-to-action__inner container">
+          <div>
+            <h2 class="call-to-action__title" data-en="Planning a renovation or construction project?">გეგმავთ რემონტს ან მშენებლობას?</h2>
+            <p class="call-to-action__text" data-en="Share your ideas and aspirations with us.">გაგვიზიარეთ თქვენი იდეები და სურვილები.</p>
+          </div>
+          <div class="call-to-action__buttons">
+            <a class="button button--primary" href="#/services" data-en="Our Services">ჩვენი მომსახურებები</a>
+            <a class="button button--secondary" href="#/contact" data-en="Contact Us">დაგვიკავშირდით</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Services ==================== -->
+
+      <header class="page-header section--dark" data-pages="services" hidden>
+        <div class="container">
+          <h1 class="page-header__title" data-en="Services">მომსახურებები</h1>
+          <p class="page-header__subtitle" data-en="Renovation and construction services under one roof, from initial project planning to full completion.">რემონტთან და მშენებლობასთან დაკავშირებული მომსახურებები ერთ სივრცეში, პროექტის დაგეგმარებიდან მის სრულ განხორციელებამდე.</p>
+        </div>
+      </header>
+
+      <div class="service-list container" data-pages="services" hidden>
+        <section id="residential" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-residential" /></svg>
+          <h2 data-en="Residential Apartment Renovation">საცხოვრებელი ბინების რემონტი</h2>
+          <div class="service-list__text">
+            <p data-en="We provide comprehensive apartment renovation services, regardless of the property’s existing condition. Our services include demolition, engineering, electrical, plumbing, finishing and other renovation works.">გთავაზობთ საცხოვრებელი ბინების სრულ სარემონტო მომსახურებას, მიუხედავად მათი არსებული მდგომარეობისა. მომსახურება მოიცავს სადემონტაჟო, საინჟინრო, ელექტროობის, სანტექნიკის, მოსაპირკეთებელ და სხვა სარემონტო სამუშაოებს.</p>
+            <p data-en="We undertake full renovation projects only. Our services do not include individual room renovations, minor repairs or standalone trade services.">ვმუშაობთ მხოლოდ სრულ სარემონტო პროექტებზე. ჩვენი მომსახურება არ მოიცავს ცალკეული ოთახების გარემონტებას, მცირე სარემონტო სამუშაოებს ან ცალკეული ხელობის მომსახურებას.</p>
+            <p data-en="Each project is carried out in accordance with your individual requirements, agreed budget and timeline.">თითოეული პროექტი ხორციელდება თქვენი ინდივიდუალური მოთხოვნების, წინასწარ შეთანხმებული ბიუჯეტისა და ვადების შესაბამისად.</p>
+          </div>
+        </section>
+        <section id="commercial" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-commercial" /></svg>
+          <h2 data-en="Commercial Property Renovation">კომერციული ფართების რემონტი</h2>
+          <div class="service-list__text">
+            <p data-en="We undertake full renovations of offices, retail spaces, hotels, restaurants and other commercial properties.">ვახორციელებთ საოფისე, სავაჭრო, სასტუმრო, სარესტორნო და სხვა კომერციული ფართების სრულ რემონტს.</p>
+            <p data-en="When planning the work, we consider the specific needs of your business, the functional purpose of the space, technical requirements and the scheduled start of your business operations.">სამუშაო პროცესის დაგეგმვისას ვითვალისწინებთ თქვენი ბიზნესის სპეციფიკას, სივრცის ფუნქციურ დანიშნულებას, ტექნიკურ მოთხოვნებსა და საქმიანობის დაწყებისთვის განსაზღვრულ ვადებს.</p>
+          </div>
+        </section>
+        <section id="house" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-house" /></svg>
+          <h2 data-en="Private House Construction and Renovation">კერძო სახლების მშენებლობა და რემონტი</h2>
+          <div class="service-list__text">
+            <p data-en="We provide comprehensive private house construction and renovation services, from architectural planning and obtaining construction permits to the handover of a completed residential property.">გთავაზობთ კერძო სახლების მშენებლობისა და რემონტის სრულ მომსახურებას, არქიტექტურული დაგეგმარებიდან და მშენებლობის ნებართვის მოპოვებიდან დასრულებული საცხოვრებელი სივრცის ჩაბარებამდე.</p>
+            <p data-en="Our services include structural works, engineering systems, façade works, interior finishing and landscaping.">მომსახურება მოიცავს კონსტრუქციულ, საინჟინრო, ფასადის, შიდა მოპირკეთებისა და გარე სივრცის კეთილმოწყობის სამუშაოებს.</p>
+          </div>
+        </section>
+        <section id="interior" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-interior" /></svg>
+          <h2 data-en="Interior Design">ინტერიერის დიზაინი</h2>
+          <div class="service-list__text">
+            <p data-en="We create interior designs for residential and commercial spaces, taking into account your preferences, needs and budget.">ვქმნით საცხოვრებელი და კომერციული სივრცეების ინტერიერის დიზაინს თქვენი სურვილების, საჭიროებებისა და ბიუჯეტის გათვალისწინებით.</p>
+            <p data-en="Our services include functional space planning, design concept development, 3D visualisations, and the selection of materials, lighting and furniture.">მომსახურება მოიცავს სივრცის ფუნქციურ დაგეგმარებას, დიზაინის კონცეფციის შემუშავებას, სამგანზომილებიანი ვიზუალიზაციების მომზადებას, მასალების, განათებისა და ავეჯის შერჩევას.</p>
+          </div>
+        </section>
+        <section id="architecture" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-architecture" /></svg>
+          <h2 data-en="Architectural Services">არქიტექტურული მომსახურება</h2>
+          <div class="service-list__text">
+            <p data-en="We develop architectural concepts, functional building layouts and the necessary architectural and technical documentation.">ვუზრუნველყოფთ არქიტექტურული კონცეფციის შემუშავებას, შენობის ფუნქციურ დაგეგმარებასა და შესაბამისი საპროექტო დოკუმენტაციის მომზადებას.</p>
+            <p data-en="Where required, our services also include project approval with the relevant authorities and administrative procedures related to obtaining construction permits.">საჭიროების შემთხვევაში მომსახურება ასევე მოიცავს შესაბამის უწყებებთან პროექტის შეთანხმებასა და მშენებლობის ნებართვის მოპოვებასთან დაკავშირებულ ადმინისტრაციულ პროცედურებს.</p>
+          </div>
+        </section>
+        <section id="furniture" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-furniture" /></svg>
+          <h2 data-en="Custom Furniture Production">ავეჯის დამზადება</h2>
+          <div class="service-list__text">
+            <p data-en="We offer custom furniture design, manufacturing and installation for residential and commercial spaces.">გთავაზობთ საცხოვრებელი და კომერციული სივრცეებისთვის ავეჯის ინდივიდუალურ დაპროექტებას, დამზადებასა და მონტაჟს.</p>
+            <p data-en="The design, dimensions, materials and functional features of the furniture are tailored to your space, interior design and individual requirements.">ავეჯის დიზაინი, ზომები, მასალები და ფუნქციური მახასიათებლები განისაზღვრება თქვენი სივრცის, ინტერიერისა და ინდივიდუალური მოთხოვნების შესაბამისად.</p>
+          </div>
+        </section>
+        <section id="materials" class="service-list__item">
+          <svg class="icon icon--large" width="40" height="40" aria-hidden="true"><use href="#icon-materials" /></svg>
+          <h2 data-en="Material Sourcing and Procurement">მასალების მოძიება და შესყიდვა</h2>
+          <div class="service-list__text">
+            <p data-en="We source and procure construction and finishing materials, sanitary ware, lighting, furniture and other interior elements from both local and international markets.">ვუზრუნველყოფთ სამშენებლო და მოსაპირკეთებელი მასალების, სანტექნიკის, განათების, ავეჯისა და ინტერიერის სხვა ელემენტების მოძიებასა და შესყიდვას როგორც ადგილობრივ, ისე საერთაშორისო ბაზარზე.</p>
+            <p data-en="Our services include supplier sourcing, price and quality comparison, procurement and transportation arrangements.">მომსახურება მოიცავს მომწოდებლების მოძიებას, ფასებისა და ხარისხის შედარებას, შესყიდვისა და ტრანსპორტირების ორგანიზებას.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="call-to-action section--stone" data-pages="services" hidden>
+        <div class="call-to-action__inner container">
+          <div>
+            <p class="call-to-action__text" data-en="You can benefit from our comprehensive renovation and construction services or independently select our interior design, architectural, custom furniture production, or material sourcing and procurement services.">თქვენ შეგიძლიათ ისარგებლოთ როგორც სრული სარემონტო და სამშენებლო მომსახურებით, ისე დამოუკიდებლად შეარჩიოთ ინტერიერის დიზაინის, არქიტექტურული მომსახურების, ავეჯის დამზადების ან მასალების მოძიებისა და შესყიდვის მომსახურება.</p>
+          </div>
+          <div class="call-to-action__buttons">
+            <a class="button button--primary" href="#/standard" data-en="Explore BRG Standard">გაეცანით ბი არ ჯი სტანდარტს</a>
+            <a class="button button--secondary" href="#/contact" data-en="Contact Us">დაგვიკავშირდით</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Projects ====================
+           To add a project: copy a card in the grid and a project <article>, then give both the same address.  -->
+
+      <header class="page-header section--dark" data-pages="projects" hidden>
+        <div class="container">
+          <h1 class="page-header__title" data-en="Projects">პროექტები</h1>
+          <p class="page-header__subtitle" data-en="Explore our completed and ongoing projects.">გაეცანით ჩვენს დასრულებულ და მიმდინარე პროექტებს.</p>
+        </div>
+      </header>
+
+      <section class="section" data-pages="home projects">
+        <div class="container">
+          <header class="section__header" data-pages="home">
+            <h2 class="section__title" data-en="Projects">პროექტები</h2>
+            <a class="arrow-link" href="#/projects">
+              <span data-en="All Projects">ყველა პროექტი</span>
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </a>
+          </header>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 45vw, 90vw"
+                  width="960" height="720"
+                  alt="საცხოვრებელი ბინის სრული რემონტი" data-en-alt="Full Residential Apartment Renovation"
+                  loading="lazy"
+                />
+              </div>
+              <p class="project-card__status" data-en="Completed">დასრულებული</p>
+              <h3 class="project-card__title"><a href="#/projects/full-apartment-renovation" data-en="Full Residential Apartment Renovation">საცხოვრებელი ბინის სრული რემონტი</a></h3>
+              <dl class="project-card__facts">
+                <div>
+                  <dt data-en="Location">მდებარეობა</dt>
+                  <dd data-en="Georgia">საქართველო</dd>
+                </div>
+                <div>
+                  <dt data-en="Area">ფართობი</dt>
+                  <dd data-en="— m²">— მ²</dd>
+                </div>
+              </dl>
+              <p class="project-card__action" aria-hidden="true">
+                <span data-en="View Project">პროექტის ნახვა</span>
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+              </p>
+            </article>
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  src="https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                  srcset="https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 45vw, 90vw"
+                  width="960" height="640"
+                  alt="ორი კერძო სახლის მშენებლობა" data-en-alt="Construction of Two Private Houses"
+                  loading="lazy"
+                />
+              </div>
+              <p class="project-card__status" data-en="Ongoing">მიმდინარე</p>
+              <h3 class="project-card__title"><a href="#/projects/two-private-houses" data-en="Construction of Two Private Houses">ორი კერძო სახლის მშენებლობა</a></h3>
+              <dl class="project-card__facts">
+                <div>
+                  <dt data-en="Location">მდებარეობა</dt>
+                  <dd data-en="Georgia">საქართველო</dd>
+                </div>
+                <div>
+                  <dt data-en="Area">ფართობი</dt>
+                  <dd data-en="— m²">— მ²</dd>
+                </div>
+              </dl>
+              <p class="project-card__action" aria-hidden="true">
+                <span data-en="View Project">პროექტის ნახვა</span>
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+              </p>
+            </article>
+            <article class="project-card">
+              <div class="project-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=960"
+                  srcset="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=1800 1800w"
+                  sizes="(min-width: 60rem) 45vw, 90vw"
+                  width="960" height="640"
+                  alt="კერძო სახლის მშენებლობა და სრული რემონტი" data-en-alt="Private House Construction and Full Renovation"
+                  loading="lazy"
+                />
+              </div>
+              <p class="project-card__status" data-en="Completed">დასრულებული</p>
+              <h3 class="project-card__title"><a href="#/projects/private-house-construction-renovation" data-en="Private House Construction and Full Renovation">კერძო სახლის მშენებლობა და სრული რემონტი</a></h3>
+              <dl class="project-card__facts">
+                <div>
+                  <dt data-en="Location">მდებარეობა</dt>
+                  <dd data-en="Georgia">საქართველო</dd>
+                </div>
+                <div>
+                  <dt data-en="Area">ფართობი</dt>
+                  <dd data-en="— m²">— მ²</dd>
+                </div>
+              </dl>
+              <p class="project-card__action" aria-hidden="true">
+                <span data-en="View Project">პროექტის ნახვა</span>
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project: Full Residential Apartment Renovation -->
+      <article data-pages="projects/full-apartment-renovation" hidden>
+        <header class="page-header section--dark">
+          <div class="container">
+            <a class="arrow-link arrow-link--back" href="#/projects">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+              <span data-en="All Projects">ყველა პროექტი</span>
+            </a>
+            <h1 class="page-header__title" data-en="Full Residential Apartment Renovation">საცხოვრებელი ბინის სრული რემონტი</h1>
+          </div>
+        </header>
+        <div class="project__cover">
+          <div class="container">
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=960"
+              srcset="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;q=75&amp;w=1800 1800w"
+              sizes="(min-width: 94rem) 84rem, 90vw"
+              width="960" height="720"
+              alt="საცხოვრებელი ბინის სრული რემონტი" data-en-alt="Full Residential Apartment Renovation"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="container">
+          <dl class="project__facts">
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-location" /></svg>
+              <dt data-en="Location">მდებარეობა</dt>
+              <dd data-en="Georgia">საქართველო</dd>
+            </div>
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-area" /></svg>
+              <dt data-en="Area">ფართობი</dt>
+              <dd data-en="— m²">— მ²</dd>
+            </div>
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-status" /></svg>
+              <dt data-en="Status">სტატუსი</dt>
+              <dd data-en="Completed">დასრულებული</dd>
+            </div>
+          </dl>
+          <div class="project__body">
+            <section>
+              <h2 data-en="About the Project">პროექტის შესახებ</h2>
+              <p class="project__description" data-en="A full apartment renovation, from demolition to the handover of the finished space, with all works coordinated by a single team.">საცხოვრებელი ბინის სრული რემონტი, სადემონტაჟო სამუშაოებიდან დასრულებული სივრცის ჩაბარებამდე. ყველა სამუშაო ერთი გუნდის კოორდინაციით შესრულდა.</p>
+            </section>
+            <section>
+              <h2 data-en="Completed Works">შესრულებული სამუშაოები</h2>
+              <ul class="project__works">
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Demolition works">სადემონტაჟო სამუშაოები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Engineering systems">საინჟინრო სისტემები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Electrical works">ელექტროობა</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Plumbing">სანტექნიკა</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Finishing works">მოსაპირკეთებელი სამუშაოები</span></li>
+              </ul>
+            </section>
+          </div>
+          <section class="project__gallery">
+            <h2 data-en="Photo and Video Gallery">ფოტო და ვიდეოგალერეა</h2>
+            <ul class="gallery">
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.pexels.com/photos/3990359/pexels-photo-3990359.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                      srcset="https://images.pexels.com/photos/3990359/pexels-photo-3990359.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/3990359/pexels-photo-3990359.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/3990359/pexels-photo-3990359.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="საცხოვრებელი ბინის სრული რემონტი: საწყისი მდგომარეობა" data-en-alt="Full Residential Apartment Renovation: Initial condition"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Initial condition">საწყისი მდგომარეობა</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="641"
+                      alt="საცხოვრებელი ბინის სრული რემონტი: სამუშაო პროცესი" data-en-alt="Full Residential Apartment Renovation: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                      srcset="https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="საცხოვრებელი ბინის სრული რემონტი: სამუშაო პროცესი" data-en-alt="Full Residential Apartment Renovation: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="637"
+                      alt="საცხოვრებელი ბინის სრული რემონტი: დასრულებული შედეგი" data-en-alt="Full Residential Apartment Renovation: Completed result"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="საცხოვრებელი ბინის სრული რემონტი: დასრულებული შედეგი" data-en-alt="Full Residential Apartment Renovation: Completed result"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button" data-video="apartment-tour.mp4">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="847"
+                      alt="საცხოვრებელი ბინის სრული რემონტი: დასრულებული შედეგი" data-en-alt="Full Residential Apartment Renovation: Completed result"
+                      loading="lazy"
+                    />
+                    <span class="gallery__play"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-play" /></svg></span>
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </article>
+
+      <!-- Project: Construction of Two Private Houses -->
+      <article data-pages="projects/two-private-houses" hidden>
+        <header class="page-header section--dark">
+          <div class="container">
+            <a class="arrow-link arrow-link--back" href="#/projects">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+              <span data-en="All Projects">ყველა პროექტი</span>
+            </a>
+            <h1 class="page-header__title" data-en="Construction of Two Private Houses">ორი კერძო სახლის მშენებლობა</h1>
+          </div>
+        </header>
+        <div class="project__cover">
+          <div class="container">
+            <img
+              src="https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+              srcset="https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+              sizes="(min-width: 94rem) 84rem, 90vw"
+              width="960" height="640"
+              alt="ორი კერძო სახლის მშენებლობა" data-en-alt="Construction of Two Private Houses"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="container">
+          <dl class="project__facts">
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-location" /></svg>
+              <dt data-en="Location">მდებარეობა</dt>
+              <dd data-en="Georgia">საქართველო</dd>
+            </div>
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-area" /></svg>
+              <dt data-en="Area">ფართობი</dt>
+              <dd data-en="— m²">— მ²</dd>
+            </div>
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-status" /></svg>
+              <dt data-en="Status">სტატუსი</dt>
+              <dd data-en="Ongoing">მიმდინარე</dd>
+            </div>
+          </dl>
+          <div class="project__body">
+            <section>
+              <h2 data-en="About the Project">პროექტის შესახებ</h2>
+              <p class="project__description" data-en="Construction of two private houses under shared planning and a single work schedule. The project is currently under way.">ორი კერძო სახლის მშენებლობა ერთიანი დაგეგმარებითა და სამუშაო გრაფიკით. პროექტი ამჟამად მიმდინარეობს.</p>
+            </section>
+            <section>
+              <h2 data-en="Ongoing Works">მიმდინარე სამუშაოები</h2>
+              <ul class="project__works">
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Structural works">კონსტრუქციული სამუშაოები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Engineering systems">საინჟინრო სისტემები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Façade works">ფასადის სამუშაოები</span></li>
+              </ul>
+            </section>
+          </div>
+          <section class="project__gallery">
+            <h2 data-en="Photo and Video Gallery">ფოტო და ვიდეოგალერეა</h2>
+            <ul class="gallery">
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="720"
+                      alt="ორი კერძო სახლის მშენებლობა: საწყისი მდგომარეობა" data-en-alt="Construction of Two Private Houses: Initial condition"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Initial condition">საწყისი მდგომარეობა</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                      srcset="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="ორი კერძო სახლის მშენებლობა: სამუშაო პროცესი" data-en-alt="Construction of Two Private Houses: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="ორი კერძო სახლის მშენებლობა: სამუშაო პროცესი" data-en-alt="Construction of Two Private Houses: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.pexels.com/photos/8961065/pexels-photo-8961065.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                      srcset="https://images.pexels.com/photos/8961065/pexels-photo-8961065.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/8961065/pexels-photo-8961065.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/8961065/pexels-photo-8961065.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="ორი კერძო სახლის მშენებლობა: სამუშაო პროცესი" data-en-alt="Construction of Two Private Houses: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="ორი კერძო სახლის მშენებლობა: სამუშაო პროცესი" data-en-alt="Construction of Two Private Houses: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1635424710928-0544e8512eae?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1635424710928-0544e8512eae?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1635424710928-0544e8512eae?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1635424710928-0544e8512eae?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="ორი კერძო სახლის მშენებლობა: სამუშაო პროცესი" data-en-alt="Construction of Two Private Houses: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </article>
+
+      <!-- Project: Private House Construction and Full Renovation -->
+      <article data-pages="projects/private-house-construction-renovation" hidden>
+        <header class="page-header section--dark">
+          <div class="container">
+            <a class="arrow-link arrow-link--back" href="#/projects">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+              <span data-en="All Projects">ყველა პროექტი</span>
+            </a>
+            <h1 class="page-header__title" data-en="Private House Construction and Full Renovation">კერძო სახლის მშენებლობა და სრული რემონტი</h1>
+          </div>
+        </header>
+        <div class="project__cover">
+          <div class="container">
+            <img
+              src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=960"
+              srcset="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;q=75&amp;w=1800 1800w"
+              sizes="(min-width: 94rem) 84rem, 90vw"
+              width="960" height="640"
+              alt="კერძო სახლის მშენებლობა და სრული რემონტი" data-en-alt="Private House Construction and Full Renovation"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="container">
+          <dl class="project__facts">
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-location" /></svg>
+              <dt data-en="Location">მდებარეობა</dt>
+              <dd data-en="Georgia">საქართველო</dd>
+            </div>
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-area" /></svg>
+              <dt data-en="Area">ფართობი</dt>
+              <dd data-en="— m²">— მ²</dd>
+            </div>
+            <div>
+              <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-status" /></svg>
+              <dt data-en="Status">სტატუსი</dt>
+              <dd data-en="Completed">დასრულებული</dd>
+            </div>
+          </dl>
+          <div class="project__body">
+            <section>
+              <h2 data-en="About the Project">პროექტის შესახებ</h2>
+              <p class="project__description" data-en="Construction and full renovation of a private house, from structural works to interior finishing and landscaping.">კერძო სახლის მშენებლობა და სრული რემონტი, კონსტრუქციული სამუშაოებიდან შიდა მოპირკეთებასა და ეზოს კეთილმოწყობამდე.</p>
+            </section>
+            <section>
+              <h2 data-en="Completed Works">შესრულებული სამუშაოები</h2>
+              <ul class="project__works">
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Structural works">კონსტრუქციული სამუშაოები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Engineering systems">საინჟინრო სისტემები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Façade works">ფასადის სამუშაოები</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Interior finishing">შიდა მოპირკეთება</span></li>
+                <li><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-check" /></svg><span data-en="Landscaping">გარე სივრცის კეთილმოწყობა</span></li>
+              </ul>
+            </section>
+          </div>
+          <section class="project__gallery">
+            <h2 data-en="Photo and Video Gallery">ფოტო და ვიდეოგალერეა</h2>
+            <ul class="gallery">
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="639"
+                      alt="კერძო სახლის მშენებლობა და სრული რემონტი: საწყისი მდგომარეობა" data-en-alt="Private House Construction and Full Renovation: Initial condition"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Initial condition">საწყისი მდგომარეობა</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                      srcset="https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="666"
+                      alt="კერძო სახლის მშენებლობა და სრული რემონტი: სამუშაო პროცესი" data-en-alt="Private House Construction and Full Renovation: Work in progress"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Work in progress">სამუშაო პროცესი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="1440"
+                      alt="კერძო სახლის მშენებლობა და სრული რემონტი: დასრულებული შედეგი" data-en-alt="Private House Construction and Full Renovation: Completed result"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="653"
+                      alt="კერძო სახლის მშენებლობა და სრული რემონტი: დასრულებული შედეგი" data-en-alt="Private House Construction and Full Renovation: Completed result"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="640"
+                      alt="კერძო სახლის მშენებლობა და სრული რემონტი: დასრულებული შედეგი" data-en-alt="Private House Construction and Full Renovation: Completed result"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+              <li>
+                <button class="gallery__item" type="button">
+                  <span class="gallery__media">
+                    <img
+                      src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&amp;q=75&amp;w=960"
+                      srcset="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&amp;q=75&amp;w=480 480w, https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&amp;q=75&amp;w=960 960w, https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&amp;q=75&amp;w=1800 1800w"
+                      sizes="(min-width: 60rem) 30vw, 50vw"
+                      width="960" height="1440"
+                      alt="კერძო სახლის მშენებლობა და სრული რემონტი: დასრულებული შედეგი" data-en-alt="Private House Construction and Full Renovation: Completed result"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span class="gallery__caption" data-en="Completed result">დასრულებული შედეგი</span>
+                </button>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </article>
+
+      <!-- ==================== Blog ====================
+           To add an article: copy a list entry and an <article>, then give both the same address.  -->
+
+      <header class="page-header section--dark" data-pages="blog" hidden>
+        <div class="container">
+          <h1 class="page-header__title" data-en="Blog">ბლოგი</h1>
+          <p class="page-header__subtitle" data-en="Useful articles on renovation, construction, design, architecture, furniture and materials, along with company news.">სასარგებლო სტატიები რემონტის, მშენებლობის, დიზაინის, არქიტექტურის, ავეჯისა და მასალების შესახებ, ასევე კომპანიის სიახლეები.</p>
+        </div>
+      </header>
+
+      <section class="section" data-pages="blog" hidden>
+        <div class="post-list container">
+          <article class="post-list__item">
+            <img
+              src="https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+              srcset="https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+              sizes="(min-width: 64rem) 40vw, 90vw"
+              width="960" height="640"
+              alt=""
+              loading="lazy"
+            />
+            <div>
+              <time datetime="2026-12-14" data-en="14 December 2026">14 დეკემბერი 2026</time>
+              <h2><a href="#/blog/preparing-for-a-full-renovation" data-en="How to Prepare for a Full Renovation">როგორ მოვემზადოთ სრული რემონტისთვის</a></h2>
+              <p data-en="Three decisions worth making before any work begins.">სამი გადაწყვეტილება, რომელთა მიღებაც სამუშაოების დაწყებამდე ჯობს.</p>
+            </div>
+          </article>
+          <article class="post-list__item">
+            <img
+              src="https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+              srcset="https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+              sizes="(min-width: 64rem) 40vw, 90vw"
+              width="960" height="640"
+              alt=""
+              loading="lazy"
+            />
+            <div>
+              <time datetime="2026-12-07" data-en="7 December 2026">7 დეკემბერი 2026</time>
+              <h2><a href="#/blog/reading-a-cost-estimate" data-en="What a Good Cost Estimate Should Show">რა უნდა ჩანდეს კარგ ხარჯთაღრიცხვაში</a></h2>
+              <p data-en="How to read an estimate before signing the contract.">როგორ წავიკითხოთ ხარჯთაღრიცხვა ხელშეკრულების გაფორმებამდე.</p>
+            </div>
+          </article>
+          <article class="post-list__item">
+            <img
+              src="https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+              srcset="https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+              sizes="(min-width: 64rem) 40vw, 90vw"
+              width="960" height="598"
+              alt=""
+              loading="lazy"
+            />
+            <div>
+              <time datetime="2026-11-30" data-en="30 November 2026">30 ნოემბერი 2026</time>
+              <h2><a href="#/blog/planning-custom-furniture" data-en="When to Start Planning Custom Furniture">როდის დავიწყოთ ავეჯის დაგეგმვა</a></h2>
+              <p data-en="Why furniture decisions belong before the electrical works.">რატომ ჯობს ავეჯზე ფიქრი ელექტროსამუშაოებამდე.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Article: How to Prepare for a Full Renovation -->
+      <article data-pages="blog/preparing-for-a-full-renovation" hidden>
+        <header class="page-header section--dark">
+          <div class="container">
+            <a class="arrow-link arrow-link--back" href="#/blog">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+              <span data-en="All Articles">ყველა სტატია</span>
+            </a>
+            <h1 class="page-header__title" data-en="How to Prepare for a Full Renovation">როგორ მოვემზადოთ სრული რემონტისთვის</h1>
+            <p class="page-header__subtitle" data-en="Three decisions worth making before any work begins.">სამი გადაწყვეტილება, რომელთა მიღებაც სამუშაოების დაწყებამდე ჯობს.</p>
+          </div>
+        </header>
+        <div class="post container">
+          <img
+            src="https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+            srcset="https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/7218525/pexels-photo-7218525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+            sizes="(min-width: 64rem) 40vw, 90vw"
+            width="960" height="640"
+            alt=""
+            loading="lazy"
+          />
+          <div class="post__body">
+            <time datetime="2026-12-14" data-en="14 December 2026">14 დეკემბერი 2026</time>
+            <section>
+              <h2 data-en="Start with how you will live there">განსაზღვრეთ, როგორ იცხოვრებთ</h2>
+              <p data-en="Before thinking about materials and colours, write down how many people will use the space, what each room has to hold and what does not work in the current layout. This list tells a designer more than a folder of pictures.">სანამ მასალებსა და ფერებზე იფიქრებთ, ჩამოწერეთ, რამდენი ადამიანი ისარგებლებს სივრცით, რა უნდა მოთავსდეს თითოეულ ოთახში და რა არ მოგწონთ არსებულ გეგმარებაში. ეს სია დიზაინერს უფრო მეტს ეტყვის, ვიდრე ფოტოების კოლექცია.</p>
+            </section>
+            <section>
+              <h2 data-en="Agree on the budget and priorities">შეათანხმეთ ბიუჯეტი და პრიორიტეტები</h2>
+              <p data-en="Separate out what is difficult to change later: wiring, plumbing, the floor base. Furniture and decor can be updated at any time, while systems hidden in the walls are far more expensive to revisit.">გამოყავით ის, რისი შეცვლაც მოგვიანებით რთულია: ელექტროობა, სანტექნიკა, იატაკის საფუძველი. ავეჯისა და დეკორის განახლება შემდეგაც შესაძლებელია, კედელში ჩამალული სისტემებისა კი გაცილებით ძვირი ჯდება.</p>
+            </section>
+            <section>
+              <h2 data-en="Plan the time">დაგეგმეთ დრო</h2>
+              <p data-en="Living in an apartment during a full renovation is usually not possible. Decide in advance where you will stay and where your belongings will be stored, and allow for the lead times of made-to-order items.">სრული რემონტის დროს ბინაში ცხოვრება, როგორც წესი, შეუძლებელია. წინასწარ გადაწყვიტეთ, სად იცხოვრებთ და სად შეინახავთ ნივთებს, და გაითვალისწინეთ შეკვეთით დასამზადებელი ელემენტების მიწოდების ვადებიც.</p>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article: What a Good Cost Estimate Should Show -->
+      <article data-pages="blog/reading-a-cost-estimate" hidden>
+        <header class="page-header section--dark">
+          <div class="container">
+            <a class="arrow-link arrow-link--back" href="#/blog">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+              <span data-en="All Articles">ყველა სტატია</span>
+            </a>
+            <h1 class="page-header__title" data-en="What a Good Cost Estimate Should Show">რა უნდა ჩანდეს კარგ ხარჯთაღრიცხვაში</h1>
+            <p class="page-header__subtitle" data-en="How to read an estimate before signing the contract.">როგორ წავიკითხოთ ხარჯთაღრიცხვა ხელშეკრულების გაფორმებამდე.</p>
+          </div>
+        </header>
+        <div class="post container">
+          <img
+            src="https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+            srcset="https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+            sizes="(min-width: 64rem) 40vw, 90vw"
+            width="960" height="640"
+            alt=""
+            loading="lazy"
+          />
+          <div class="post__body">
+            <time datetime="2026-12-07" data-en="7 December 2026">7 დეკემბერი 2026</time>
+            <section>
+              <h2 data-en="Works and materials listed separately">სამუშაოები და მასალები ცალ-ცალკე</h2>
+              <p data-en="Each work item should be described with a quantity, a unit and a price, with materials listed on their own. A single total does not let you compare offers or see what you are paying for.">თითოეული სამუშაო უნდა იყოს აღწერილი რაოდენობით, საზომი ერთეულითა და ფასით, მასალები კი ცალკე ჩამონათვალში. ერთიანი ჯამური თანხა არ გაძლევთ საშუალებას, შეადაროთ შეთავაზებები ან დაინახოთ, რაში იხდით.</p>
+            </section>
+            <section>
+              <h2 data-en="What is not included">რა არ შედის ფასში</h2>
+              <p data-en="Ask whether transport, waste removal and preparatory works are covered. These are the items that most often turn into additional costs.">იკითხეთ, შედის თუ არა ფასში ტრანსპორტირება, ნარჩენების გატანა და მოსამზადებელი სამუშაოები. სწორედ ეს პუნქტები ხდება ხშირად დამატებითი ხარჯის მიზეზი.</p>
+            </section>
+            <section>
+              <h2 data-en="How changes are handled">როგორ ხდება ცვლილება</h2>
+              <p data-en="The contract should state how additional work is agreed and who approves it. The final amount then changes only when you decide it should.">ხელშეკრულებაში უნდა ეწეროს, როგორ თანხმდება დამატებითი სამუშაო და ვინ ამტკიცებს მას. მაშინ საბოლოო თანხა მხოლოდ თქვენი გადაწყვეტილებით შეიცვლება.</p>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article: When to Start Planning Custom Furniture -->
+      <article data-pages="blog/planning-custom-furniture" hidden>
+        <header class="page-header section--dark">
+          <div class="container">
+            <a class="arrow-link arrow-link--back" href="#/blog">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+              <span data-en="All Articles">ყველა სტატია</span>
+            </a>
+            <h1 class="page-header__title" data-en="When to Start Planning Custom Furniture">როდის დავიწყოთ ავეჯის დაგეგმვა</h1>
+            <p class="page-header__subtitle" data-en="Why furniture decisions belong before the electrical works.">რატომ ჯობს ავეჯზე ფიქრი ელექტროსამუშაოებამდე.</p>
+          </div>
+        </header>
+        <div class="post container">
+          <img
+            src="https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+            srcset="https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960 960w, https://images.pexels.com/photos/5974037/pexels-photo-5974037.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800 1800w"
+            sizes="(min-width: 64rem) 40vw, 90vw"
+            width="960" height="598"
+            alt=""
+            loading="lazy"
+          />
+          <div class="post__body">
+            <time datetime="2026-11-30" data-en="30 November 2026">30 ნოემბერი 2026</time>
+            <section>
+              <h2 data-en="Furniture and layout together">ავეჯი და გეგმარება ერთად</h2>
+              <p data-en="A built-in wardrobe or kitchen determines where sockets, lighting and water outlets need to be. When furniture is planned at the end of a renovation, those points often turn out to be in the wrong place.">ჩაშენებული კარადა ან სამზარეულო განსაზღვრავს, სად უნდა იყოს როზეტი, განათება და წყლის გამოყვანა. თუ ავეჯი რემონტის ბოლოს იგეგმება, ეს წერტილები ხშირად არასწორ ადგილას აღმოჩნდება.</p>
+            </section>
+            <section>
+              <h2 data-en="Final measurements after finishing">ზუსტი აზომვა მოპირკეთების შემდეგ</h2>
+              <p data-en="The concept comes early, but final dimensions are taken once walls and floors are complete. A few millimetres decide how precisely a piece fits its place.">კონცეფცია ადრე იქმნება, საბოლოო ზომები კი კედლებისა და იატაკის დასრულების შემდეგ იღება. რამდენიმე მილიმეტრი განსაზღვრავს, რამდენად ზუსტად ჩაჯდება ავეჯი სივრცეში.</p>
+            </section>
+            <section>
+              <h2 data-en="Material chosen by use">მასალა გამოყენების მიხედვით</h2>
+              <p data-en="Kitchen, bathroom and bedroom furniture face different demands. Choose a surface by how often it will be touched, cleaned and exposed to water.">სამზარეულოს, აბაზანისა და საძინებლის ავეჯს განსხვავებული დატვირთვა აქვს. შეარჩიეთ ზედაპირი იმის მიხედვით, რამდენად ხშირად შეეხებით, გაწმენდთ და დაასველებთ მას.</p>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <section class="call-to-action section--stone" data-pages="projects projects/* blog/*" hidden>
+        <div class="call-to-action__inner container">
+          <div>
+            <h2 class="call-to-action__title" data-en="Planning a renovation or construction project?">გეგმავთ რემონტს ან მშენებლობას?</h2>
+            <p class="call-to-action__text" data-en="Share your ideas and aspirations with us.">გაგვიზიარეთ თქვენი იდეები და სურვილები.</p>
+          </div>
+          <div class="call-to-action__buttons">
+            <a class="button button--primary" href="#/contact" data-en="Contact Us">დაგვიკავშირდით</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Contact ==================== -->
+
+      <header class="page-header section--dark" data-pages="contact" hidden>
+        <div class="container">
+          <h1 class="page-header__title" data-en="Contact">კონტაქტი</h1>
+        </div>
+      </header>
+
+      <section class="section section--stone" data-pages="home contact">
+        <div class="contact-section container">
+          <div>
+            <h2 class="contact-section__title" data-en="Planning a renovation or construction project?">გეგმავთ რემონტს ან მშენებლობას?</h2>
+            <p class="contact-section__text" data-en="Share your ideas and aspirations with us.">გაგვიზიარეთ თქვენი იდეები და სურვილები.</p>
+            <!-- Phone, address and hours: replace the "to be confirmed" texts when available -->
+            <dl class="contact-section__details">
+              <div>
+                <dt data-en="Email">ელფოსტა</dt>
+                <dd><a href="mailto:info@brgservice.ge">info@brgservice.ge</a></dd>
+              </div>
+              <div>
+                <dt data-en="Phone">ტელეფონი</dt>
+                <dd data-en="To be confirmed">დაზუსტდება</dd>
+              </div>
+              <div>
+                <dt data-en="Address">მისამართი</dt>
+                <dd data-en="To be confirmed">დაზუსტდება</dd>
+              </div>
+              <div>
+                <dt data-en="Working hours">სამუშაო საათები</dt>
+                <dd data-en="To be confirmed">დაზუსტდება</dd>
+              </div>
+              <div>
+                <dt data-en="Social media">სოციალური ქსელები</dt>
+                <dd>
+                  <ul class="social-links">
+                    <li>
+                      <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+                        <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-facebook" /></svg>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+                        <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-instagram" /></svg>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                        <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-linkedin" /></svg>
+                      </a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form" novalidate>
+            <div class="contact-form__field">
+              <label for="contact-name" data-en="Name">სახელი</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" aria-describedby="contact-name-error" required />
+              <p id="contact-name-error" class="contact-form__error" hidden data-en="Please enter your name.">გთხოვთ, მიუთითოთ სახელი.</p>
+            </div>
+            <div class="contact-form__field">
+              <label for="contact-phone" data-en="Phone">ტელეფონი</label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="contact-phone-error" required />
+              <p id="contact-phone-error" class="contact-form__error" hidden data-en="Please enter a valid phone number.">გთხოვთ, მიუთითოთ ტელეფონის სწორი ნომერი.</p>
+            </div>
+            <div class="contact-form__field">
+              <label for="contact-email" data-en="Email (optional)">ელფოსტა (არასავალდებულო)</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" aria-describedby="contact-email-error" />
+              <p id="contact-email-error" class="contact-form__error" hidden data-en="Please check the email address.">გთხოვთ, შეამოწმოთ ელფოსტის მისამართი.</p>
+            </div>
+            <div class="contact-form__field">
+              <label for="contact-message" data-en="Message">შეტყობინება</label>
+              <textarea id="contact-message" name="message" rows="4" aria-describedby="contact-message-error" required></textarea>
+              <p id="contact-message-error" class="contact-form__error" hidden data-en="Please describe your project briefly.">გთხოვთ, მოკლედ აღწეროთ თქვენი პროექტი.</p>
+            </div>
+            <div class="contact-form__footer">
+              <button class="button button--primary" type="submit" data-en="Send Message">გაგზავნა</button>
+              <div class="contact-form__status" role="status">
+                <p data-result="sent" hidden data-en="Thank you, your message has been sent. We will be in touch soon.">გმადლობთ, თქვენი შეტყობინება გაგზავნილია. მალე დაგიკავშირდებით.</p>
+                <p data-result="mail" hidden data-en="Your message is ready in your email app. Send it from there to finish.">შეტყობინება მზადაა თქვენს ელფოსტის პროგრამაში. დასასრულებლად გაგზავნეთ იგი იქიდან.</p>
+                <p data-result="failed" hidden data-en="The message could not be sent. Please try again or write to us by email.">შეტყობინება ვერ გაიგზავნა. სცადეთ ხელახლა ან მოგვწერეთ ელფოსტაზე.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== Page not found ==================== -->
+
+      <header class="page-header section--dark" data-pages="not-found" hidden>
+        <div class="container">
+          <a class="arrow-link arrow-link--back" href="#/">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
+            <span data-en="Back to Home">მთავარ გვერდზე დაბრუნება</span>
+          </a>
+          <h1 class="page-header__title" data-en="Page not found">გვერდი ვერ მოიძებნა</h1>
+          <p class="page-header__subtitle" data-en="The address may have changed, or the page no longer exists.">შესაძლოა, მისამართი შეიცვალა ან გვერდი აღარ არსებობს.</p>
+        </div>
+      </header>
+    </main>
+
+    <footer class="section--dark">
+      <div class="footer__inner container">
+        <svg class="footer__logo" viewBox="0 0 824 343" fill="currentColor" aria-hidden="true"><use href="#logo" /></svg>
+        <address><a href="mailto:info@brgservice.ge">info@brgservice.ge</a></address>
+        <ul class="social-links">
+          <li>
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-facebook" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-instagram" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-linkedin" /></svg>
+            </a>
+          </li>
+        </ul>
+        <p class="footer__copyright">
+          © <span id="current-year">2026</span> <span data-en="BRG Service. All rights reserved.">ბი არ ჯი სერვისი. ყველა უფლება დაცულია.</span>
+        </p>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" aria-label="ფოტო და ვიდეოგალერეა" data-en-aria-label="Photo and Video Gallery">
+      <div class="lightbox__stage"></div>
+      <div class="lightbox__bar">
+        <p class="lightbox__caption"></p>
+        <div class="lightbox__controls">
+          <button type="button" data-step="-1" aria-label="წინა" data-en-aria-label="Previous"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-arrow-left" /></svg></button>
+          <button type="button" data-step="1" aria-label="შემდეგი" data-en-aria-label="Next"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-arrow-right" /></svg></button>
+          <button type="button" data-close aria-label="დახურვა" data-en-aria-label="Close"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-close" /></svg></button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- WhatsApp: put the real number in the link and remove "hidden" to show the button -->
+    <a class="whatsapp-button" href="https://wa.me/995500000000" target="_blank" rel="noreferrer" aria-label="მოგვწერეთ WhatsApp-ზე" data-en-aria-label="Message us on WhatsApp" hidden>
+      <svg width="26" height="26" fill="currentColor" aria-hidden="true"><use href="#icon-whatsapp" /></svg>
+    </a>
   </body>
 </html>
