@@ -1,0 +1,5 @@
+/* Page not found */
+
+.not-found {
+  min-height: calc(100vh - var(--header-height));
+}

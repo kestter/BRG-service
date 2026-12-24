@@ -1,0 +1,48 @@
+/* About us */
+
+.about {
+  display: grid;
+  gap: var(--space-l);
+}
+
+.about__lead {
+  max-width: 32em;
+  font-size: var(--text-title-s);
+  line-height: 1.65;
+}
+
+.about__copy .about__lead {
+  margin-block: var(--space-m) 1.5rem;
+}
+
+.about__photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  clip-path: var(--cut-corner);
+}
+
+.about__paragraphs {
+  display: grid;
+  gap: 1.5rem;
+  color: var(--color-slate);
+}
+
+@media (min-width: 60rem) {
+  .about {
+    grid-template-columns: 1fr 1fr;
+    column-gap: clamp(3rem, 7vw, 7rem);
+  }
+
+  .about__copy,
+  .about__lead {
+    align-self: center;
+  }
+
+  .about__paragraphs {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+}

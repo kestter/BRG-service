@@ -1,0 +1,247 @@
+/* Homepage. The about, project and contact sections use aboutus.css, projects.css and contact.css */
+
+/* ---------- Home: hero ---------- */
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: max(100svh, 38rem);
+  margin-top: calc(var(--header-height) * -1);
+  overflow: hidden;
+}
+
+/* Three photographs that dissolve into one another along the wordmark's diagonal */
+.hero__collage {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__collage img {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__collage img:nth-child(1) {
+  height: 46%;
+}
+
+.hero__collage img:nth-child(2) {
+  top: 26%;
+  height: 46%;
+  mask-image: linear-gradient(170deg, transparent 12%, #000 42%);
+}
+
+.hero__collage img:nth-child(3) {
+  top: 54%;
+  height: 46%;
+  mask-image: linear-gradient(170deg, transparent 12%, #000 42%);
+}
+
+/* Navy wash: ties the pictures together and keeps the text readable */
+.hero__collage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgb(26 34 56 / 94%) 12%, rgb(26 34 56 / 62%) 48%, transparent 82%),
+    linear-gradient(to bottom, rgb(26 34 56 / 72%), transparent 24%),
+    rgb(26 34 56 / 22%);
+}
+
+.hero__content {
+  position: relative;
+  padding-block: calc(var(--header-height) + 4rem) clamp(2.5rem, 6vw, 5rem);
+}
+
+.hero__headline {
+  max-width: 13ch;
+  font-size: var(--text-display);
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+.hero__text {
+  max-width: 46ch;
+  margin-block: 1.5rem 2.25rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}
+
+.hero__buttons {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 48rem) {
+  .hero__collage img:nth-child(n) {
+    top: 0;
+    width: 48%;
+    height: 100%;
+  }
+
+  .hero__collage img:nth-child(2) {
+    left: 25%;
+    width: 50%;
+    mask-image: linear-gradient(102deg, transparent 6%, #000 34%);
+  }
+
+  .hero__collage img:nth-child(3) {
+    left: 52%;
+    mask-image: linear-gradient(102deg, transparent 6%, #000 34%);
+  }
+
+  .hero__buttons {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+
+/* ---------- Home: services ---------- */
+
+.service-index {
+  position: relative;
+  border-top: 1px solid var(--color-navy-line);
+}
+
+.service-index li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--color-navy-line);
+}
+
+.service-index__link {
+  flex: 1;
+  padding-block: 1.5rem;
+  font-size: var(--text-title-s);
+  line-height: 1.4;
+}
+
+.service-index__photo {
+  flex-shrink: 0;
+  width: 5.5rem;
+  height: 4rem;
+  overflow: hidden;
+}
+
+.service-index__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 60rem) {
+  .service-index {
+    --photo-width: 44%;
+
+    border-top: 0;
+  }
+
+  .service-index li {
+    width: calc(100% - var(--photo-width) - clamp(3rem, 7vw, 7rem));
+  }
+
+  .service-index li:first-child {
+    border-top: 1px solid var(--color-navy-line);
+  }
+
+  .service-index__link {
+    padding-block: 1.625rem;
+    font-size: clamp(1.125rem, 0.8rem + 0.8vw, 1.5rem);
+    font-weight: 300;
+    transition: padding-left var(--transition);
+  }
+
+  .service-index__item--active .service-index__link {
+    padding-left: 1.5rem;
+    background: linear-gradient(var(--color-gold), var(--color-gold)) left center / 0.75rem 2px no-repeat;
+  }
+
+  .service-index__photo {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: var(--photo-width);
+    height: 100%;
+    opacity: 0;
+    clip-path: var(--cut-corner);
+    transition: opacity 500ms ease;
+  }
+
+  .service-index__item--active .service-index__photo {
+    opacity: 1;
+  }
+}
+
+/* ---------- Home: BRG Standard highlights ---------- */
+
+.highlights {
+  display: grid;
+}
+
+.highlights__photo {
+  width: 100%;
+  height: 100%;
+  max-height: 60vw;
+  object-fit: cover;
+}
+
+.highlights__content {
+  padding: var(--space-section) var(--page-gutter);
+}
+
+.highlights__subtitle {
+  margin-top: 1rem;
+  color: var(--color-light-muted);
+  font-size: var(--text-lead);
+}
+
+.highlights__list {
+  display: grid;
+  gap: var(--space-l);
+  margin-block: var(--space-l);
+}
+
+.highlights__list svg {
+  color: var(--color-gold);
+}
+
+.highlights__list h3 {
+  margin-block: 1rem 0.625rem;
+  font-size: var(--text-title-s);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.highlights__list p {
+  color: var(--color-light-muted);
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 40rem) {
+  .highlights__list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 60rem) {
+  .highlights {
+    grid-template-columns: 2fr 3fr;
+  }
+
+  /* min-height keeps a tall photo from stretching the section beyond its text */
+  .highlights__photo {
+    height: 0;
+    min-height: 100%;
+    max-height: none;
+  }
+
+  .highlights__content {
+    max-width: 60rem;
+    padding-left: clamp(3rem, 6vw, 7rem);
+  }
+}
