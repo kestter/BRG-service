@@ -237,6 +237,7 @@ const englishTexts = {
   'contact.phonePending': 'To be confirmed',
 
   // Footer
+  'footer.quickLinks': 'Quick Links',
   'footer.rights': 'BRG Service. All rights reserved.',
 
   // Page not found
