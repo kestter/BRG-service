@@ -237,7 +237,7 @@ const englishTexts = {
   'contact.phonePending': 'To be confirmed',
 
   // Footer
-  'footer.rights': 'BRG Service. All rights reserved. Made by Kestterrr.',
+  'footer.rights': 'BRG Service. All rights reserved.',
 
   // Page not found
   'notFound.title': 'Page not found',
