@@ -1,7 +1,7 @@
 /** Company details and service settings. Empty values are simply not used. */
 const siteConfig = {
   email: 'info@brgservice.ge',
-  phone: '', // e.g. '+995 32 200 00 00'
+  phone: '...', // e.g. '+995 32 200 00 00'
   whatsapp: '', // digits only with country code, e.g. '995500000000'; shows the WhatsApp button
 
   // Replace with the company's own profile addresses

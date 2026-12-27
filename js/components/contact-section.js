@@ -16,7 +16,7 @@ class ContactSection extends HTMLElement {
         <div class="contact-section container">
           <div>
             <h2 class="contact-section__title" data-i18n="contact.prompt">გეგმავთ რემონტს ან მშენებლობას?</h2>
-            <p class="contact-section__text" data-i18n="contact.invitation">გაგვიზიარეთ თქვენი იდეები და სურვილები.</p>
+            <p class="contact-section__text " data-i18n="contact.invitation">გაგვიზიარეთ თქვენი იდეები და სურვილები.</p>
             <dl class="contact-section__details">
               <div>
                 <dt data-i18n="contact.email">ელფოსტა</dt>
@@ -28,11 +28,11 @@ class ContactSection extends HTMLElement {
               </div>
               <div>
                 <dt data-i18n="contact.address">მისამართი</dt>
-                <dd data-i18n="contact.addressValue">დაზუსტდება</dd>
+                <dd data-i18n="contact.addressValue">...</dd>
               </div>
               <div>
                 <dt data-i18n="contact.hours">სამუშაო საათები</dt>
-                <dd data-i18n="contact.hoursValue">დაზუსტდება</dd>
+                <dd data-i18n="contact.hoursValue">...</dd>
               </div>
               <div>
                 <dt data-i18n="contact.social">სოციალური ქსელები</dt>
